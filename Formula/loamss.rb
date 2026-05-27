@@ -17,28 +17,28 @@
 class Loamss < Formula
   desc "Personal data infrastructure: one boundary for every AI tool"
   homepage "https://github.com/loamss/loamss"
-  version "0.1.4"
+  version "0.1.5"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/loamss/loamss/releases/download/v#{version}/loamss-v#{version}-darwin-arm64.tar.gz"
-      sha256 "bbb820ab984ad91c83f1e1e16809ab3754d78403a7fb67aa1d50d5bd535b2e6a"
+      sha256 "c3aee9937266e82997c5b20429d6591c395cfbf8b01eef18d54953222fee093f"
     end
     on_intel do
       url "https://github.com/loamss/loamss/releases/download/v#{version}/loamss-v#{version}-darwin-amd64.tar.gz"
-      sha256 "3534358e65c445cb909ba59dc6abcb398c434e346e685a584213e0ca101ae2a1"
+      sha256 "059de52a9081156056ee7bf3e530eaf095a1bbc9b18295eaa9fc46d201d18dad"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/loamss/loamss/releases/download/v#{version}/loamss-v#{version}-linux-arm64.tar.gz"
-      sha256 "4716a836d991ae2e70c029dbe73cff532743310260f0ac219319881ba8b9110c"
+      sha256 "e444f5e57b6e92beeddfe30c3a789a00a90b30035cc247657575736ef167bd8f"
     end
     on_intel do
       url "https://github.com/loamss/loamss/releases/download/v#{version}/loamss-v#{version}-linux-amd64.tar.gz"
-      sha256 "acda0b395021945ea0a68ceb55551703e03d07811ca24ba6d5871cbef11d1439"
+      sha256 "215f87ce9a7a997221d86b34eb31e305cb94f22337b7f8740743d53f236379e8"
     end
   end
 
